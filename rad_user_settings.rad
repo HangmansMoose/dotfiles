@@ -1,4 +1,4 @@
-// raddbg 0.9.29 user file
+// raddbg 0.9.30 user file
 
 recent_project:
 {
@@ -15,13 +15,13 @@ window:
   size: 2176 1670
   split_x
   pos: 880 245
-  monitor: "\\\\.\\DISPLAY1"
+  monitor: "\\\\.\\DISPLAY6"
   font_size: 20
   panels:
   {
     0.813079:
     {
-      0.759744:
+      0.692089:
       {
         0.297954:
         {
@@ -45,17 +45,34 @@ window:
             watch: expression: "query:watch_pins"
           }
         }
-        0.702046: selected text:
+        0.702046:
         {
           selected
-          expression: "file:\"G:/game_dev/game_projects/fhtagn/code/main.odin\".data"
-          project: ""
-          query: input: ""
-          cursor: 0x1b1
-          mark: 0x1b1
+          text:
+          {
+            expression: "file:\"G:/game_dev/game_projects/project_eora/code/main.odin\".data"
+            project: ""
+            query: input: ""
+            cursor: 0xcac
+            mark: 0xcac
+          }
+          text:
+          {
+            selected
+            expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/api.odin\".data"
+            auto: 1
+            project: ""
+            query: input: ""
+            cursor: 0x90c
+            mark: 0x90c
+            cursor_line: 1
+            cursor_column: 1
+            mark_line: 1
+            mark_column: 1
+          }
         }
       }
-      0.240256:
+      0.307911:
       {
         0.521399:
         {
@@ -250,7 +267,7 @@ keybindings:
   { toggle_dev_menu d ctrl shift alt }
 }
 code_font: "BlexMono Nerd Font"
-current_path: "G:/game_dev/game_projects/fhtagn/build"
+current_path: "G:/game_dev/game_projects/project_eora/build"
 theme_color:
 {
   tags: background
@@ -664,15 +681,27 @@ breakpoint:
   source_location: "../external_repos/OdinResources/karl-zylinski/Karl2D/karl2d.odin:98:1"
   hit_count: 0
 }
+breakpoint:
+{
+  project: ""
+  source_location: "../game_dev/game_projects/fhtagn/code/main.odin:144:1"
+  hit_count: 0
+}
+breakpoint:
+{
+  project: ""
+  source_location: "../game_dev/game_projects/project_eora/code/main.odin:128:13"
+  hit_count: 1
+}
 debug_info:
 {
-  path: "G:/game_dev/game_projects/fhtagn/build/fhtagn.pdb"
-  timestamp: 66228492838126
+  path: "G:/game_dev/game_projects/project_eora/build/project_eora.pdb"
+  timestamp: 66230324674139
   project: ""
 }
 debug_info:
 {
-  path: "G:/game_dev/game_projects/fhtagn/build/game_pdbs/fhtagn_1.pdb"
-  timestamp: 66228492837819
+  path: "G:/game_dev/game_projects/project_eora/build/game_pdbs/project_eora_1.pdb"
+  timestamp: 66230324673930
   project: ""
 }

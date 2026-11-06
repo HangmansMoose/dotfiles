@@ -1,0 +1,155 @@
+# Koda Glade
+# Helix port of koda.nvim by Oskar Nurm (MIT): https://github.com/oskarnurm/koda.nvim
+
+# Syntax
+"attribute"                   = "keyword"
+"type"                        = "type"
+"type.builtin"                = "type"
+"type.parameter"              = "type"
+"type.enum.variant"           = "const"
+"constructor"                 = "fg"
+"constant"                    = "const"
+"constant.builtin"            = "const"
+"constant.builtin.boolean"    = "const"
+"constant.character"          = "char"
+"constant.character.escape"   = "fg"
+"constant.numeric"            = "const"
+"string"                      = "string"
+"string.regexp"               = "string"
+"string.special"              = "fg"
+"string.special.path"         = "fg"
+"string.special.symbol"       = "fg"
+"string.special.url"          = { fg = "fg", underline = { style = "line" } }
+"comment"                     = "comment"
+"comment.line.documentation"  = "comment"
+"comment.block.documentation" = "comment"
+"variable"                    = "fg"
+"variable.builtin"            = "const"
+"variable.parameter"          = "fg"
+"variable.other.member"       = "fg"
+"label"                       = "keyword"
+"punctuation"                 = "keyword"
+"punctuation.delimiter"       = "type"
+"punctuation.bracket"         = "fg"
+"punctuation.special"         = "fg"
+"keyword"                     = "keyword"
+"keyword.control.return"      = "emphasis"
+"keyword.operator"            = "operator"
+"operator"                    = "operator"
+"function"                    = { fg = "func", modifiers = ["bold"] }
+"function.builtin"            = { fg = "func", modifiers = ["bold"] }
+"function.method"             = { fg = "func", modifiers = ["bold"] }
+"function.macro"              = "const"
+"function.special"            = "const"
+"tag"                         = "keyword"
+"tag.builtin"                 = "fg"
+"namespace"                   = "fg"
+"special"                     = { fg = "const", modifiers = ["bold"] }
+"embedded"                    = "fg"
+"markup.heading"              = { fg = "emphasis", modifiers = ["bold"] }
+"markup.list"                 = "emphasis"
+"markup.list.checked"         = "success"
+"markup.list.unchecked"       = "danger"
+"markup.bold"                 = { modifiers = ["bold"] }
+"markup.italic"               = { modifiers = ["italic"] }
+"markup.strikethrough"        = { fg = "danger", modifiers = ["crossed_out"] }
+"markup.link"                 = { fg = "emphasis", underline = { style = "line" } }
+"markup.link.label"           = "emphasis"
+"markup.link.text"            = "emphasis"
+"markup.link.url"             = { fg = "info", underline = { style = "line" } }
+"markup.quote"                = "comment"
+"markup.raw"                  = "const"
+"diff.plus"                   = "success"
+"diff.minus"                  = "danger"
+"diff.delta"                  = "warning"
+"diff.delta.moved"            = "info"
+"diff.delta.conflict"         = "danger"
+
+# Interface
+"ui.background"               = { bg = "bg" }
+"ui.background.separator"     = "dim"
+"ui.text"                     = "fg"
+"ui.text.focus"               = { fg = "fg", bg = "line", modifiers = ["bold"] }
+"ui.text.inactive"            = "comment"
+"ui.text.info"                = "fg"
+"ui.text.directory"           = "emphasis"
+"ui.cursor"                   = { fg = "bg", bg = "cursor_secondary" }
+"ui.cursor.primary"           = { fg = "bg", bg = "cursor" }
+"ui.cursor.match"             = { fg = "special", modifiers = ["bold"] }
+"ui.cursorline.primary"       = { bg = "line" }
+"ui.cursorcolumn.primary"     = { bg = "line" }
+"ui.selection"                = { bg = "line" }
+"ui.selection.primary"        = { bg = "dim" }
+"ui.highlight"                = { bg = "line" }
+"ui.highlight.frameline"      = { bg = "frameline" }
+"ui.gutter"                   = { bg = "bg" }
+"ui.linenr"                   = "comment"
+"ui.linenr.selected"          = { fg = "special", modifiers = ["bold"] }
+"ui.statusline"               = { fg = "fg", bg = "line" }
+"ui.statusline.inactive"      = { fg = "comment", bg = "line" }
+"ui.statusline.normal"        = { fg = "bg", bg = "fg" }
+"ui.statusline.insert"        = { fg = "bg", bg = "const" }
+"ui.statusline.select"        = { fg = "bg", bg = "highlight" }
+"ui.bufferline"               = { fg = "comment", bg = "bg" }
+"ui.bufferline.active"        = { fg = "emphasis", bg = "line" }
+"ui.bufferline.background"    = { bg = "bg" }
+"ui.popup"                    = { bg = "bg" }
+"ui.popup.info"               = { bg = "bg" }
+"ui.help"                     = { fg = "fg", bg = "bg" }
+"ui.window"                   = "border"
+"ui.menu"                     = { fg = "fg", bg = "bg" }
+"ui.menu.selected"            = { fg = "fg", bg = "line", modifiers = ["bold"] }
+"ui.menu.scroll"              = { fg = "fg", bg = "line" }
+"ui.virtual.whitespace"       = "dim"
+"ui.virtual.indent-guide"     = "line"
+"ui.virtual.ruler"            = { bg = "line" }
+"ui.virtual.wrap"             = "dim"
+"ui.virtual.inlay-hint"       = "comment"
+"ui.virtual.jump-label"       = { fg = "const", modifiers = ["bold"] }
+"ui.debug.breakpoint"         = "danger"
+"ui.debug.active"             = "warning"
+"tabstop"                     = { bg = "line" }
+"error"                       = "danger"
+"warning"                     = "warning"
+"info"                        = "fg"
+"hint"                        = "info"
+"diagnostic.error"            = { underline = { color = "danger", style = "line" } }
+"diagnostic.warning"          = { underline = { color = "warning", style = "line" } }
+"diagnostic.info"             = { underline = { color = "fg", style = "line" } }
+"diagnostic.hint"             = { underline = { color = "info", style = "line" } }
+"diagnostic.unnecessary"      = { modifiers = ["dim"] }
+"diagnostic.deprecated"       = { modifiers = ["crossed_out"] }
+
+rainbow = ["const", "info", "success", "cyan", "pink", "danger", "emphasis"]
+
+[palette]
+bg               = "#f7f7f7"
+fg               = "#000000"
+dim              = "#bfd9d9"
+line             = "#e2eeee"
+keyword          = "#525252"
+type             = "#708b8d"
+operator         = "#708b8d"
+comment          = "#696969"
+border           = "#999999"
+emphasis         = "#325cc0"
+func             = "#325cc0"
+string           = "#448c27"
+char             = "#7a3e9d"
+special          = "#7a3e9d"
+const            = "#7a3e9d"
+highlight        = "#bc7500"
+info             = "#007acc"
+success          = "#448c27"
+warning          = "#bc7500"
+danger           = "#d13e23"
+green            = "#448c27"
+orange           = "#ec8013"
+red              = "#aa3731"
+pink             = "#7a3e9d"
+cyan             = "#0083b2"
+
+# Derived
+cursor           = "#000000"
+cursor_secondary = "#7c7c7c"
+frameline        = "#ebddc6"
