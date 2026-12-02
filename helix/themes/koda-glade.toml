@@ -19,7 +19,7 @@
 "string.special"              = "fg"
 "string.special.path"         = "fg"
 "string.special.symbol"       = "fg"
-"string.special.url"          = { fg = "fg", underline = { style = "line" } }
+"string.special.url"          = "fg"
 "comment"                     = "comment"
 "comment.line.documentation"  = "comment"
 "comment.block.documentation" = "comment"
@@ -53,10 +53,10 @@
 "markup.bold"                 = { modifiers = ["bold"] }
 "markup.italic"               = { modifiers = ["italic"] }
 "markup.strikethrough"        = { fg = "danger", modifiers = ["crossed_out"] }
-"markup.link"                 = { fg = "emphasis", underline = { style = "line" } }
+"markup.link"                 = "emphasis"
 "markup.link.label"           = "emphasis"
 "markup.link.text"            = "emphasis"
-"markup.link.url"             = { fg = "info", underline = { style = "line" } }
+"markup.link.url"             = "info"
 "markup.quote"                = "comment"
 "markup.raw"                  = "const"
 "diff.plus"                   = "success"
@@ -113,10 +113,6 @@
 "warning"                     = "warning"
 "info"                        = "fg"
 "hint"                        = "info"
-"diagnostic.error"            = { underline = { color = "danger", style = "line" } }
-"diagnostic.warning"          = { underline = { color = "warning", style = "line" } }
-"diagnostic.info"             = { underline = { color = "fg", style = "line" } }
-"diagnostic.hint"             = { underline = { color = "info", style = "line" } }
 "diagnostic.unnecessary"      = { modifiers = ["dim"] }
 "diagnostic.deprecated"       = { modifiers = ["crossed_out"] }
 

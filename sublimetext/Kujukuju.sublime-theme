@@ -50,14 +50,14 @@
             "fg": "#87919D",
             "style": "dark"
         },
-        {
-            "class": "window",
-            "layer0.tint": "#141824",
-            "layer0.opacity": 1.0
-        },
+        //{
+        //    "class": "window",
+        //    "layer0.tint": "#141824",
+        //    "layer0.opacity": 1.0
+        //},
         {
             "class": "sidebar_label",
-            "font.face": "CaskaydiaMono NF",
+            "font.face": "IBM Plex Sans",
             "font.size": 14
         },
         {
@@ -118,7 +118,7 @@
             "font.bold": true,
             "font.size": 14,
             "case": "upper",
-            "content_margin": [0,0,0,10]
+            //"content_margin": [0,0,0,10]
         },
         {
             "class": "sidebar_heading",
@@ -474,9 +474,6 @@
         },
         {
             "class": "panel_control",
-            "attributes": [
-                "output"
-            ],
             "layer0.tint": "#1A2431",
             "layer0.opacity": 1.0
         },

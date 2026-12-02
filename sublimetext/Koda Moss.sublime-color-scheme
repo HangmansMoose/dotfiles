@@ -2,7 +2,8 @@
     "name": "Koda Moss",
     "author": "Sublime Text port of koda.nvim by oskarnurm (https://github.com/oskarnurm/koda.nvim)",
     "variables": {
-        "bg": "#0e1415",
+        //"bg": "#0e1415",
+        "bg": "#050505",
         "fg": "#cecece",
         //"caret": "#cecece55",
         "caret": "#40ff4099",
@@ -10,7 +11,8 @@
         "selection": "#182325",
         "selection_border": "#30464a",
         "inactive_selection": "#141c1e",
-        "gutter": "#0e1415",
+        //"gutter": "#0e1415",
+        "gutter": "#050505",
         "gutter_fg": "#707070",
         "gutter_hl": "#dfdf8e",
         "guide": "#30464a",
@@ -487,7 +489,7 @@
         {
             "name": "Markup underline",
             "scope": "markup.underline",
-            "font_style": "underline"
+            "font_style": "none"
         },
         {
             "name": "Markup strikethrough",
@@ -498,7 +500,7 @@
             "name": "Markup link",
             "scope": "markup.underline.link, markup.link, meta.link",
             "foreground": "var(markup_url)",
-            "font_style": "underline"
+            "font_style": "none"
         },
         {
             "name": "Markup link text",

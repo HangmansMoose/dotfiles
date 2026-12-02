@@ -8,6 +8,7 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   // Extensions to install automatically on a new install
+  "line_ending": "prefer_lf",
   "auto_install_extensions": {
       "colored-zed-icons-theme": true,
       "comment": true,
@@ -157,7 +158,7 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "Kujukuju Darker"
+    "dark": "Koda Moss"
   },
 
   // Theme Customizations
@@ -428,7 +429,7 @@
       "terminal.background": "#050505",
       "tab.inactive_background": "#101010",
       "tab.active_background": "#182325",
-      "players": [{ "cursor": "#8e8e8e"}],
+      "players": [{ "cursor": "#40ff40"}],
       "syntax": {
         // todo encompasses TODO, WIP, MAYBE, ?
         "constant.comment.todo": {

@@ -14,16 +14,16 @@ window:
 {
   size: 2176 1670
   split_x
-  pos: 880 245
-  monitor: "\\\\.\\DISPLAY6"
+  pos: 832 213
+  monitor: "\\\\.\\DISPLAY1"
   font_size: 20
   panels:
   {
-    0.813079:
+    0.903110:
     {
-      0.692089:
+      0.614578:
       {
-        0.297954:
+        0.172846:
         {
           0.50:
           {
@@ -45,37 +45,48 @@ window:
             watch: expression: "query:watch_pins"
           }
         }
-        0.702046:
+        0.827154:
         {
-          selected
           text:
           {
             expression: "file:\"G:/game_dev/game_projects/project_eora/code/main.odin\".data"
             project: ""
             query: input: ""
-            cursor: 0xcac
-            mark: 0xcac
+            cursor: 0xd4d
+            mark: 0xd4d
+          }
+          text:
+          {
+            expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/game.odin\".data"
+            project: ""
+            query: input: ""
+            cursor: 0xc15
+            mark: 0xc15
+          }
+          text:
+          {
+            expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/player.odin\".data"
+            project: ""
+            query: input: ""
+            cursor: 0x87
+            mark: 0x87
           }
           text:
           {
             selected
-            expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/api.odin\".data"
-            auto: 1
+            expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/entity.odin\".data"
             project: ""
             query: input: ""
-            cursor: 0x90c
-            mark: 0x90c
-            cursor_line: 1
-            cursor_column: 1
-            mark_line: 1
-            mark_column: 1
+            cursor: 0x34d
+            mark: 0x34d
           }
         }
       }
-      0.307911:
+      0.385422:
       {
         0.521399:
         {
+          selected
           watch:
           {
             selected
@@ -93,7 +104,7 @@ window:
             watch_expression:
             {
               project: ""
-              expression: window_render_glue
+              expression: handle
             }
           }
           watch: expression: "query:locals"
@@ -124,7 +135,7 @@ window:
         }
       }
     }
-    0.186921:
+    0.096890:
     {
       0.50: watch:
       {
@@ -675,33 +686,15 @@ debug_info:
   timestamp: 66214462492614
   project: "G:/game_dev/game_projects/project_threepwood/.raddbg_project"
 }
-breakpoint:
-{
-  project: ""
-  source_location: "../external_repos/OdinResources/karl-zylinski/Karl2D/karl2d.odin:98:1"
-  hit_count: 0
-}
-breakpoint:
-{
-  project: ""
-  source_location: "../game_dev/game_projects/fhtagn/code/main.odin:144:1"
-  hit_count: 0
-}
-breakpoint:
-{
-  project: ""
-  source_location: "../game_dev/game_projects/project_eora/code/main.odin:128:13"
-  hit_count: 1
-}
 debug_info:
 {
   path: "G:/game_dev/game_projects/project_eora/build/project_eora.pdb"
-  timestamp: 66230324674139
+  timestamp: 66230426550105
   project: ""
 }
 debug_info:
 {
   path: "G:/game_dev/game_projects/project_eora/build/game_pdbs/project_eora_1.pdb"
-  timestamp: 66230324673930
+  timestamp: 66230426549770
   project: ""
 }

@@ -29,8 +29,9 @@
         "popup_bg": "#151515",
         "popup_border": "#2a2a28",
         "popup_fg": "#c9c4b8",
-        //"comment": "#af9661",
-        "comment": "#6f7b68",
+        "comment": "#727169", // Original
+        //"comment": "#6f7b68", 
+        //"comment": "#d8af7a", // Modus comment colour
         "doc_comment": "#6f7b68",
         "todo": "#FF0000",
         "string": "#98c379",

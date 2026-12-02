@@ -5,8 +5,8 @@
 
 	// Performance — disable redundant built-in indexer
     // when LSP is handling completions
-    "index_files": true,
-    "show_definitions": true,
+    "index_files": false,
+    "show_definitions": false,
 
     // UI
     "line_padding_top": -1,
@@ -36,7 +36,7 @@
 	"color_scheme": "Koda Moss.sublime-color-scheme",
 	"theme": "Kujukuju.sublime-theme",
 	//"font_face": "GoogleSansCode NF Medium",
-	"font_face": "Monaspace Neon NF",
+	"font_face": "CaskaydiaMono NF",
 	"font_size": 13,
 	"font_options": [
 		//"no_bold",
@@ -69,9 +69,9 @@
 	],
 
     // Build 4200+ — migrate off legacy Python 3.3 plugin host
-    //"disable_plugin_host_3.3": true,
+    "disable_plugin_host_3.3": false,
 
-	"hardware_acceleration": "opengl",
+	//"hardware_acceleration": "opengl",
 	"hot_exit": false,
 	"console_max_history_lines": 5000,
 	//"syntax_detection_size_limit": 67108864,
@@ -87,6 +87,12 @@
 	
 	/*			UI 							*/
 	
+	// Treble Theme
+	"adaptive_theme_style": "analog",
+	"adaptive_contrast": true,
+	"folder_icon_color": "yellow",
+	"folder_icon_style": "solid",
+
 	"auto_complete_triggers":
 	[
 		{
