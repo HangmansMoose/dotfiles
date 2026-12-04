@@ -15,7 +15,7 @@ window:
   size: 2176 1670
   split_x
   pos: 832 213
-  monitor: "\\\\.\\DISPLAY1"
+  monitor: "\\\\.\\DISPLAY6"
   font_size: 20
   panels:
   {
@@ -47,6 +47,7 @@ window:
         }
         0.827154:
         {
+          selected
           text:
           {
             expression: "file:\"G:/game_dev/game_projects/project_eora/code/main.odin\".data"
@@ -77,8 +78,8 @@ window:
             expression: "file:\"G:/game_dev/game_projects/project_eora/code/game/entity.odin\".data"
             project: ""
             query: input: ""
-            cursor: 0x34d
-            mark: 0x34d
+            cursor: 0x21a
+            mark: 0x21a
           }
         }
       }
@@ -86,7 +87,6 @@ window:
       {
         0.521399:
         {
-          selected
           watch:
           {
             selected
@@ -100,11 +100,6 @@ window:
             {
               project: "G:/game_dev/game_projects/project_threepwood/.raddbg_project"
               expression: "game_state.movement"
-            }
-            watch_expression:
-            {
-              project: ""
-              expression: handle
             }
           }
           watch: expression: "query:locals"
